@@ -57,7 +57,7 @@ Plataforma para gerir projetos de software e orquestrar agentes de IA que execut
 ### E2 Backlog
 - **US-201** Como utilizador, quero criar Epics dentro de um projeto.
 - **US-202** Como utilizador, quero criar User Stories dentro de um Epic.
-- **US-203** Como utilizador, quero criar Tasks dentro de uma User Story, com estado, prioridade e descrição.
+- **US-203** Como utilizador, quero criar Tasks dentro de uma User Story, com estado, prioridade, descrição e controlo de tempo.
 - **US-204** Como utilizador, quero mover Tasks entre estados (*Por fazer, Em curso, Em revisão, Concluída*), com regras de transição válidas.
 
 ### E3 Quadro Kanban
